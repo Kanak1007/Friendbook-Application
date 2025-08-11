@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Friend Book</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" />
+    <style>
+        * {
+          margin: 0;
+          padding: 0;
+          box-sizing: border-box;
+        }
+
+        body {
+          font-family: 'Poppins', sans-serif;
+          background: #f0f2f5;
+          color: #222;
+        }
+
+        nav {
+          background: linear-gradient(to right, #1abc9c, #16a085);
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          padding: 1.2rem 3rem;
+          box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .logo {
+          font-size: 1.8rem;
+          font-weight: 700;
+          color: white;
+          text-decoration: none;
+        }
+
+        .logo span {
+          margin: 0 5px;
+          color: #f1c40f;
+        }
+
+        .nav-links a {
+          margin-left: 2rem;
+          color: white;
+          text-decoration: none;
+          font-weight: 500;
+          transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+          opacity: 0.8;
+        }
+
+        .hero {
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          padding: 4rem 6rem;
+          min-height: 90vh;
+          background: #f8f9fa;
+        }
+
+        .hero-text {
+          max-width: 50%;
+        }
+
+        .hero-text h1 {
+          font-size: 3.5rem;
+          color: #27ae60;
+          margin-bottom: 1rem;
+        }
+
+        .hero-text p {
+          font-size: 1.1rem;
+          color: #555;
+          line-height: 1.7;
+          margin-bottom: 2rem;
+        }
+
+        .buttons {
+          display: flex;
+          gap: 1rem;
+        }
+
+        .buttons a {
+          padding: 0.9rem 1.8rem;
+          font-size: 1rem;
+          border-radius: 30px;
+          text-decoration: none;
+          transition: 0.3s;
+        }
+
+        .join-btn {
+          background: linear-gradient(to right, #2ecc71, #27ae60);
+          color: white;
+          font-weight: 600;
+        }
+
+        .join-btn:hover {
+          opacity: 0.85;
+        }
+
+        .login-btn {
+          border: 2px solid #27ae60;
+          color: #27ae60;
+          font-weight: 600;
+          background: transparent;
+        }
+
+        .login-btn:hover {
+          background: #27ae60;
+          color: white;
+        }
+
+        .hero-image img {
+          width: 420px;
+          max-width: 100%;
+          border-radius: 15px;
+          box-shadow: 0 5px 25px rgba(0,0,0,0.15);
+        }
+
+        @media (max-width: 768px) {
+          .hero {
+            flex-direction: column;
+            padding: 3rem 2rem;
+            text-align: center;
+          }
+
+          .hero-text {
+            max-width: 100%;
+          }
+
+          .hero-image {
+            margin-top: 2rem;
+          }
+        }
+    </style>
+</head>
+<body>
+<!-- Navbar -->
+<nav>
+    <a href="#" class="logo">✨ Friend <span>Book</span> ✨</a>
+    <div class="nav-links">
+        <a href="#">About</a>
+        <a href="#">Features</a>
+        <a href="#">Pricing</a>
+        <a href="#">Community</a>
+        <a href="#">Blog</a>
+        <a href="/login">Login</a>
+        <a href="/register" class="join-btn">Sign Up</a>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero">
+    <div class="hero-text">
+        <h1>Connect, Share, and Discover</h1>
+        <p>
+            Experience a new way of socializing with friends and making new connections.
+            Share moments, stories, and memories in a secure and friendly environment.
+        </p>
+        <div class="buttons">
+            <a href="/register" class="join-btn">Join Community</a>
+            <a href="/login" class="login-btn">Login</a>
+        </div>
+    </div>
+    <div class="hero-image">
+        <img src="https://via.placeholder.com/150" alt="User Illustration">
+
+    </div>
+</section>
+</body>
+</html>
